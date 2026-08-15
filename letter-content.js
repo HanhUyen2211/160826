@@ -30,6 +30,6 @@ window.LETTER_CONTENT = {
   music: {
     // Để trống để dùng nhạc ambient có sẵn, hoặc điền "assets/ten-bai-hat.mp3".
     src: "assets/Tido Kang - Star - (320 Kbps).mp3",
-    volume: 0.22
+    volume: 0.5
   }
 };
