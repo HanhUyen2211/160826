@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Một lá thư nhỏ được gửi đến một người đặc biệt."
+    />
+    <meta name="theme-color" content="#111713" />
+    <title>Một lá thư dành cho bạn</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-texture" aria-hidden="true"></div>
+
+    <main class="experience" id="experience">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Về trạng thái ban đầu">
+          <span class="wordmark__mark" aria-hidden="true">L</span>
+          <span class="wordmark__text">Thư dưới trăng</span>
+        </a>
+
+        <button
+          class="icon-button sound-toggle"
+          id="soundToggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Tắt âm thanh"
+          title="Tắt âm thanh"
+        >
+          <span class="sound-toggle__on" aria-hidden="true">♪</span>
+          <span class="sound-toggle__off" aria-hidden="true">♪</span>
+        </button>
+      </header>
+
+      <section class="scene" aria-label="Bì thư dành riêng cho bạn">
+        <div class="celestial" aria-hidden="true">
+          <img
+            class="celestial__moon"
+            src="assets/moon.svg"
+            alt=""
+            width="160"
+            height="160"
+          />
+          <span class="celestial__star">✦</span>
+        </div>
+
+        <div class="intro-copy" id="introCopy">
+          <p class="eyebrow">Dưới cùng một vầng trăng</p>
+          <h1>Dành riêng cho <span data-letter="recipient">bạn</span></h1>
+        </div>
+
+        <div class="envelope-wrap" id="envelopeWrap" aria-hidden="true">
+          <div class="envelope-shadow"></div>
+          <div class="envelope">
+            <div class="envelope__back"></div>
+            <div class="envelope__lining"></div>
+
+            <div class="envelope__front">
+              <div class="envelope__address">
+                <span>Gửi</span>
+                <strong data-letter="recipient">bạn</strong>
+              </div>
+              <img
+                class="envelope__postmark"
+                src="assets/postmark.svg"
+                alt=""
+                width="96"
+                height="82"
+              />
+            </div>
+
+            <div class="envelope__flap"></div>
+          </div>
+        </div>
+
+        <button
+          class="seal-button"
+          id="openLetter"
+          type="button"
+          aria-label="Mở lá thư"
+          title="Mở lá thư"
+        >
+          <span class="seal-button__edge" aria-hidden="true"></span>
+          <span class="seal-button__face" aria-hidden="true">L</span>
+        </button>
+
+        <div class="letter-layer" id="letterLayer" aria-hidden="true">
+          <button
+            class="icon-button close-letter"
+            id="closeLetter"
+            type="button"
+            aria-label="Đóng lá thư"
+            title="Đóng lá thư"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+
+          <article
+            class="letter"
+            id="letter"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="letterGreeting"
+            tabindex="-1"
+          >
+            <div class="letter__inner">
+              <header class="letter__header">
+                <p class="letter__place" data-letter="place"></p>
+                <time class="letter__date" data-letter="date"></time>
+              </header>
+
+              <div class="letter__body">
+                <h2 id="letterGreeting" data-letter="greeting"></h2>
+                <div class="letter__paragraphs" data-letter="paragraphs"></div>
+
+                <footer class="letter__footer">
+                  <p data-letter="closing"></p>
+                  <p class="letter__signature" data-letter="signature"></p>
+                </footer>
+
+                <p class="letter__postscript" data-letter="postscript"></p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <p class="sr-only" id="statusMessage" aria-live="polite"></p>
+    </main>
+
+    <noscript>
+      <p class="noscript-message">
+        Hãy bật JavaScript để mở lá thư này.
+      </p>
+    </noscript>
+
+    <script src="letter-content.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
